@@ -149,6 +149,4 @@ eslint --init
 
 # 参考
 
-Next.jsプロジェクトの作り方: https://nextjs.org/learn/basics/getting-started/setup
-
-入れるパッケージについてのちょっとくわしい解説: https://gitlab.com/jkk-web/tech-baito-web/-/wikis/Packages-&-Plugins
+Next.jsプロジェクトの作り方 (公式): https://nextjs.org/learn/basics/getting-started/setup
